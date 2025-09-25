@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "title": "Product Management Intern",
+    "organization": "Tech Innovations Ltd",
+    "location": "Mumbai",
+    "duration": "3 months",
+    "sector": "Technology",
+    "skills_required": [
+      "Product Strategy",
+      "Market Research",
+      "Data Analysis",
+      "Communication"
+    ],
+    "description": "Join our product team to learn product strategy and market analysis.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Digital Marketing PM Intern",
+    "organization": "Digital Solutions Corp",
+    "location": "Bangalore",
+    "duration": "6 months",
+    "sector": "Marketing",
+    "skills_required": [
+      "Digital Marketing",
+      "Analytics",
+      "Social Media",
+      "Communication"
+    ],
+    "description": "Work on digital marketing campaigns and product positioning.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Fintech Product Intern",
+    "organization": "Financial Services Inc",
+    "location": "Delhi",
+    "duration": "4 months",
+    "sector": "Finance",
+    "skills_required": [
+      "Financial Analysis",
+      "Product Development",
+      "Research",
+      "Technology"
+    ],
+    "description": "Develop financial products and analyze market trends.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate",
+      "MBA"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Healthcare PM Intern",
+    "organization": "MedTech Solutions",
+    "location": "Hyderabad",
+    "duration": "5 months",
+    "sector": "Healthcare",
+    "skills_required": [
+      "Healthcare Knowledge",
+      "Product Strategy",
+      "Research",
+      "Communication"
+    ],
+    "description": "Work on healthcare product development and market research.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "E-commerce Product Intern",
+    "organization": "Online Retail Giant",
+    "location": "Pune",
+    "duration": "3 months",
+    "sector": "E-commerce",
+    "skills_required": [
+      "E-commerce",
+      "Data Analysis",
+      "Customer Research",
+      "Product Strategy"
+    ],
+    "description": "Analyze customer behavior and improve product features.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "EdTech Product Intern",
+    "organization": "Learning Platform Ltd",
+    "location": "Chennai",
+    "duration": "4 months",
+    "sector": "Education",
+    "skills_required": [
+      "Education Technology",
+      "Product Design",
+      "User Research",
+      "Analytics"
+    ],
+    "description": "Design educational products and conduct user research.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Automotive PM Intern",
+    "organization": "Auto Innovations",
+    "location": "Mumbai",
+    "duration": "6 months",
+    "sector": "Automotive",
+    "skills_required": [
+      "Automotive Knowledge",
+      "Product Development",
+      "Market Research",
+      "Technology"
+    ],
+    "description": "Work on automotive product development and innovation.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate",
+      "MBA"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Gaming Product Intern",
+    "organization": "GameDev Studios",
+    "location": "Bangalore",
+    "duration": "3 months",
+    "sector": "Gaming",
+    "skills_required": [
+      "Gaming",
+      "Product Strategy",
+      "User Experience",
+      "Analytics"
+    ],
+    "description": "Develop gaming products and analyze player behavior.",
+    "education_level": [
+      "Graduate",
+      "Postgraduate"
+    ]
+  }
+]
