@@ -118,10 +118,21 @@ const CandidateForm: React.FC<CandidateFormProps> = ({ onSubmit, loading }) => {
   };
 
   return (
-    <div className="bg-white rounded-lg shadow-lg p-6 md:p-8">
-      <div className="mb-6">
-        <h2 className="text-2xl font-bold text-gray-800 mb-2">Tell Us About Yourself</h2>
-        <p className="text-gray-600">Help us find the perfect PM internship for you</p>
+    <div className="bg-white rounded-2xl shadow-2xl p-8 md:p-10 border border-gray-100 relative overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-blue-100 to-purple-100 rounded-full opacity-50 transform translate-x-16 -translate-y-16"></div>
+      <div className="absolute bottom-0 left-0 w-24 h-24 bg-gradient-to-tr from-green-100 to-blue-100 rounded-full opacity-40 transform -translate-x-12 translate-y-12"></div>
+      
+      <div className="mb-8 relative z-10">
+        <div className="flex items-center mb-4">
+          <div className="bg-gradient-to-r from-blue-500 to-purple-600 p-3 rounded-xl mr-4">
+            <FaUser className="text-white text-xl" />
+          </div>
+          <div>
+            <h2 className="text-3xl font-bold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">Tell Us About Yourself</h2>
+            <p className="text-gray-600 text-lg">Help us find the perfect PM internship opportunity for you</p>
+          </div>
+        </div>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-6">
@@ -215,14 +226,21 @@ const CandidateForm: React.FC<CandidateFormProps> = ({ onSubmit, loading }) => {
         </div>
 
         {/* Submit Button */}
-        <button
-          type="submit"
-          disabled={loading}
-          className="w-full bg-primary-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center"
-        >
-          <FaSearch className="mr-2" />
-          {loading ? 'Finding Recommendations...' : 'Get My Recommendations'}
-        </button>
+        <div className="relative">
+          <button
+            type="submit"
+            disabled={loading}
+            className="w-full bg-gradient-to-r from-blue-600 via-purple-600 to-blue-700 text-white py-4 px-8 rounded-xl font-bold text-lg hover:from-blue-700 hover:to-purple-700 focus:outline-none focus:ring-4 focus:ring-blue-300 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center shadow-lg hover:shadow-xl transform hover:scale-105 active:scale-95"
+          >
+            <div className="flex items-center">
+              <FaSearch className="mr-3 text-xl" />
+              <span>{loading ? 'Finding Your Perfect Matches...' : 'Discover My Dream Internships'}</span>
+            </div>
+          </button>
+          {!loading && (
+            <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 rounded-xl opacity-0 hover:opacity-20 transition-opacity duration-300 pointer-events-none"></div>
+          )}
+        </div>
       </form>
     </div>
   );
